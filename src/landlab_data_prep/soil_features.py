@@ -53,7 +53,7 @@ def classify_soil_texture(sand, silt, clay):
         return 9
     if clay >= 35 and sand >= 45:
         return 10
-    if clay >= 40 and sand >= 40:
+    if clay >= 40 and silt >= 40:
         return 11
     if clay >= 40 and sand <= 45 and silt < 40:
         return 12

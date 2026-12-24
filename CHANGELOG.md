@@ -10,6 +10,14 @@
   lists what it skipped at the end. The DEM is still required. From Python,
   `run_raster_pipeline` still raises unless it is given a `skipped` dict.
 
+### Fixed
+
+- Silty clay soils (clay and silt both 40 % or more) got no texture class, so
+  their cells lost porosity, field capacity, wilting point, friction angle and
+  soil density.
+  Some clays with 40 to 45 % sand were classed as silty clay. The rule tested
+  sand where it should test silt.
+
 ## 1.1.0 - 2026-11-22
 
 Installs and runs on any machine: Python 3.10 to 3.14 with pip or conda, a
